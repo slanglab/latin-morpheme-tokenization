@@ -1,0 +1,1 @@
+We use [LEMLAT 3.0](https://github.com/CIRCSE/LEMLAT3) to segment our Latin corpora into morphemes. 
